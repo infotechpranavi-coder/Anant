@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Disallow private and system paths
+Disallow: /admin/
+Disallow: /administrator/
+Disallow: /login/
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Disallow: /.git/
+Disallow: /.env
+Disallow: /cgi-bin/
+
+# Sitemap
+Sitemap: https://www.anantenterprise.net.in/sitemap.xml
